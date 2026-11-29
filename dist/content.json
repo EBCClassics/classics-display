@@ -668,6 +668,21 @@
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-8442c3da5bf1cc51",
+      "mode": "news",
+      "title": "One Race, Two Winners: A Rare Story From Ancient Greek Athletics",
+      "published": "2026-11-28",
+      "publishedLabel": "28 November 2026",
+      "body": "An ancient Greek epigram records a rare outcome in a Carian race in…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/11/29/one-race-two-winners-story-ancient-greek-athletics/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-a6821ba0704040e4",
       "mode": "news",
       "title": "How Ancient Athens Tackled Counterfeit Money 2,400 Years Ago",
@@ -831,21 +846,6 @@
       "sourceLabel": "Archaeology magazine · AIA",
       "sourceUrl": "https://archaeology.org/news/2026/10/30/household-cupboard-excavated-in-pompeii/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-f0a6f95bb158233c",
-      "mode": "news",
-      "title": "Child’s Sarcophagus Discovered in Romania",
-      "published": "2026-10-29",
-      "publishedLabel": "29 October 2026",
-      "body": "CONSTANTA, ROMANIA—Romania Insider reports that an intact Roman sarcophagus has been uncovered in the necropolis […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/10/29/childs-sarcophagus-discovered-in-romania/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -876,14 +876,14 @@
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-11-27T15:02:49Z",
+    "lastSuccess": "2026-11-29T14:13:25Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-11-27"
+    "latestPublication": "2026-11-28"
   },
   "events": [
     {
