@@ -668,6 +668,36 @@
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-d02cd155b2509bf9",
+      "mode": "news",
+      "title": "Possible Roman Funerary Monument Unearthed in Italy",
+      "published": "2026-12-01",
+      "publishedLabel": "1 December 2026",
+      "body": "ATRIPALDA, ITALY—The rectangular foundation of a Roman monument from the imperial period has been uncovered […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/01/possible-roman-funerary-monument-unearthed-in-italy/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-9ac587c4dd22d652",
+      "mode": "news",
+      "title": "Well-Preserved Roman Chain Found in Switzerland",
+      "published": "2026-12-01",
+      "publishedLabel": "1 December 2026",
+      "body": "ESCHENZ, SWITZERLAND—La Brújula Verde reports that an iron chain estimated to be 2,000 years old […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/01/well-preserved-roman-chain-found-in-switzerland/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-8442c3da5bf1cc51",
       "mode": "news",
       "title": "One Race, Two Winners: A Rare Story From Ancient Greek Athletics",
@@ -846,14 +876,14 @@
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-11-30T16:52:53Z",
+    "lastSuccess": "2026-12-01T23:50:20Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-11-28"
+    "latestPublication": "2026-12-01"
   },
   "events": [
     {
