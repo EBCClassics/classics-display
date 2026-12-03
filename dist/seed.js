@@ -669,6 +669,51 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-9063b110a25d4790",
+      "mode": "news",
+      "title": "Alexander the Great’s Tomb Found Says Greek Archaeologist",
+      "published": "2026-12-03",
+      "publishedLabel": "3 December 2026",
+      "body": "Greek archaeologist Calliope Limneos-Papakosta says a monumental structure uncovered beneath a public park in Alexandria is…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-b2ca0695f9aafff8",
+      "mode": "news",
+      "title": "How Ancient Greek Runners Were Kept From Jumping the Gun",
+      "published": "2026-12-02",
+      "publishedLabel": "2 December 2026",
+      "body": "Stone sockets in the stadium at Nemea and an unexpected clue from ancient catapults…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/02/ancient-greek-starting-gate-nemea-hysplex/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-5601d9f0e86c911c",
+      "mode": "news",
+      "title": "Roman-Era Statue Unearthed in Southwestern Turkey",
+      "published": "2026-12-02",
+      "publishedLabel": "2 December 2026",
+      "body": "ANTALYA, TURKEY—Yeni Şafak reports that an 1,800-year-old marble statue has been unearthed in southwestern Turkey […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-d02cd155b2509bf9",
       "mode": "news",
       "title": "Possible Roman Funerary Monument Unearthed in Italy",
@@ -877,14 +922,14 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-01T23:50:20Z",
+    "lastSuccess": "2026-12-03T04:59:30Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-12-01"
+    "latestPublication": "2026-12-03"
   },
   "events": [
     {
