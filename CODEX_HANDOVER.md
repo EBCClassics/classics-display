@@ -97,5 +97,5 @@ The browser uploader accepted individual files, not a whole folder. Upload files
 - Actual eStream viewing-distance, long unattended running and offline restart remain separate player checks. Desktop results do not establish them.
 
 <!-- NEWS_STATUS_START -->
-Daily source check: 2026-12-03T04:59:30Z. 15 feed notices retained; latest report 2026-12-03. Both test suites passed before this save. Deployment is recorded in https://github.com/EBCClassics/classics-display/actions/runs/47039216936.
+Daily source check: 2026-12-04T05:55:48Z. 16 feed notices retained; latest report 2026-12-04. Both test suites passed before this save. Deployment is recorded in https://github.com/EBCClassics/classics-display/actions/runs/47277432878.
 <!-- NEWS_STATUS_END -->

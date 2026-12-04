@@ -669,6 +669,36 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-2e7531d35c5bbea7",
+      "mode": "news",
+      "title": "How Samos Became One of the Wealthiest Islands of Ancient Greece",
+      "published": "2026-12-04",
+      "publishedLabel": "4 December 2026",
+      "body": "The ancient Greek island of Samos (Greek: Σάμος) became one of the wealthiest…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/04/samos-wealthiest-island-ancient-greece/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-f8a699245f42f51e",
+      "mode": "news",
+      "title": "How Ancient Greek Words Became ‘Heathen’ in Bible Translations",
+      "published": "2026-12-03",
+      "publishedLabel": "3 December 2026",
+      "body": "Ancient Greek words referring to nations and non-Jewish peoples became “heathen” in early translations of…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/03/ancient-greek-words-heathen-bible-translations/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-9063b110a25d4790",
       "mode": "news",
       "title": "Alexander the Great’s Tomb Found Says Greek Archaeologist",
@@ -877,21 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/11/07/marble-greece-temple-apollo-originated-mani/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-0ab01c085b8ac48e",
-      "mode": "news",
-      "title": "Southern Italian Burial May Have Belonged to a Priestess",
-      "published": "2026-11-05",
-      "publishedLabel": "5 November 2026",
-      "body": "MANDURIA, ITALY—According to the Greek Reporter, a rock-cut tomb uncovered in southern Italy’s Archaeological Park…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/11/05/southern-italian-burial-may-have-belonged-to-a-priestess/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -922,14 +937,14 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-03T04:59:30Z",
+    "lastSuccess": "2026-12-04T05:55:48Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-12-03"
+    "latestPublication": "2026-12-04"
   },
   "events": [
     {
