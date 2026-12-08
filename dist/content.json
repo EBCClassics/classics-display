@@ -668,6 +668,21 @@
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-6ad6d1a666778f12",
+      "mode": "news",
+      "title": "Nearly 400 Human Skulls Found Beneath Roman Amphitheater in Spain",
+      "published": "2026-12-08",
+      "publishedLabel": "8 December 2026",
+      "body": "Hundreds of human skulls found beneath a Roman amphitheater in Spain are raising questions…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/08/human-skulls-roman-amphitheater-spain/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-2e7531d35c5bbea7",
       "mode": "news",
       "title": "How Samos Became One of the Wealthiest Islands of Ancient Greece",
@@ -891,21 +906,6 @@
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/11/10/prehistoric-miners-extracted-red-ochre-greece/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-9c09907d0817eda1",
-      "mode": "news",
-      "title": "Marble From Greece’s Temple of Apollo May Have Originated in Mani",
-      "published": "2026-11-07",
-      "publishedLabel": "7 November 2026",
-      "body": "A marble relief from Greece’s Temple of Apollo Epicurius at Bassai may have…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/11/07/marble-greece-temple-apollo-originated-mani/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -936,14 +936,14 @@
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-04T05:55:48Z",
+    "lastSuccess": "2026-12-08T16:41:09Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-12-04"
+    "latestPublication": "2026-12-08"
   },
   "events": [
     {
