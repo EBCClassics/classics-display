@@ -669,6 +669,51 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-3de3d919ebc1fa3b",
+      "mode": "news",
+      "title": "How Thracian Kings Switched Sides From Macedonia to Rome",
+      "published": "2026-12-09",
+      "publishedLabel": "9 December 2026",
+      "body": "Thracian kings who once fought alongside the ancient Greek kingdom of Macedon gradually turned to…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/09/thracian-kings-macedonia-rome/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-8a6de15820776d81",
+      "mode": "news",
+      "title": "Germany Repatriates Paleolithic Artifacts to Greece",
+      "published": "2026-12-08",
+      "publishedLabel": "8 December 2026",
+      "body": "BERLIN, GERMANY—The Guardian reports that more than 8,000 artifacts excavated in Greece by a Nazi […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-7ea69813c1b0e892",
+      "mode": "news",
+      "title": "Laser Scans Offer New Look at Roman Colosseum Inscription",
+      "published": "2026-12-08",
+      "publishedLabel": "8 December 2026",
+      "body": "COVENTRY, ENGLAND—According to a statement released by the University of Warwick, a new high-resolution laser…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/08/laser-scans-offer-new-look-at-roman-colosseum-inscription/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-6ad6d1a666778f12",
       "mode": "news",
       "title": "Nearly 400 Human Skulls Found Beneath Roman Amphitheater in Spain",
@@ -862,51 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Archaeology magazine · AIA",
       "sourceUrl": "https://archaeology.org/news/2026/11/24/what-did-children-in-a-greek-colony-eat-2500-years-ago/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-19f0037a69232d59",
-      "mode": "news",
-      "title": "Well-Preserved Murals Uncovered at Roman Residence in Spain",
-      "published": "2026-11-20",
-      "publishedLabel": "20 November 2026",
-      "body": "MÉRIDA, SPAIN—According to the Greek Reporter, well-preserved wall paintings have been discovered in a courtyard […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/11/20/well-preserved-murals-uncovered-at-roman-residence-in-spain/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-0ee579cef28f1cf5",
-      "mode": "news",
-      "title": "Students Recover Roman Military Artifacts in Northern England",
-      "published": "2026-11-20",
-      "publishedLabel": "20 November 2026",
-      "body": "REDESDALE, ENGLAND—A student excavation at a site on the Roman frontier in northeastern England uncovered […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/11/20/students-recover-roman-military-artifacts-in-northern-england/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-d86e9ced18b781b9",
-      "mode": "news",
-      "title": "Prehistoric Miners Extracted Red Ochre in Greece 28,000 Years Ago",
-      "published": "2026-11-10",
-      "publishedLabel": "10 November 2026",
-      "body": "Prehistoric miners extracted red ochre in Greece at least 28,000 years ago, according to…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/11/10/prehistoric-miners-extracted-red-ochre-greece/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,14 +937,14 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-08T16:41:09Z",
+    "lastSuccess": "2026-12-09T18:56:00Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-12-08"
+    "latestPublication": "2026-12-09"
   },
   "events": [
     {
