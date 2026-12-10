@@ -1,5 +1,10 @@
 # Changelog
 
+## 10 December 2026: daily discovery source check
+
+- Refreshed the source-attributed discovery bank (16 retained feed notices; latest report 2026-12-10). No generated reporting or remote photographs.
+- Content/scheduling checks and feed-safety checks passed before this save. Deployment outcome: [publishing workflow](https://github.com/EBCClassics/classics-display/actions/runs/48644617222); a saved commit alone does not establish successful deployment.
+
 ## 9 December 2026: daily discovery source check
 
 - Refreshed the source-attributed discovery bank (16 retained feed notices; latest report 2026-12-09). No generated reporting or remote photographs.

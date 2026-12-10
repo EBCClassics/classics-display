@@ -669,6 +669,36 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-d36f5346135792bc",
+      "mode": "news",
+      "title": "Radar Scans Help Rescue a Sinking Roman Mosaic in Sicily",
+      "published": "2026-12-10",
+      "publishedLabel": "10 December 2026",
+      "body": "Researchers have used radar scans and digital imaging to rescue a sinking Roman mosaic…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/10/radar-scans-rescue-sinking-roman-mosaic-sicily/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-8ddf6ff0e1c649e5",
+      "mode": "news",
+      "title": "Marble Sculpture of Horse’s Head Found in Libya",
+      "published": "2026-12-10",
+      "publishedLabel": "10 December 2026",
+      "body": "SUSA, LIBYA—According to the Greek Reporter, a storm in the Mediterranean Sea exposed part of […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/10/marble-sculpture-of-horses-head-found-in-libya/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-3de3d919ebc1fa3b",
       "mode": "news",
       "title": "How Thracian Kings Switched Sides From Macedonia to Rome",
@@ -681,6 +711,21 @@ window.SEEDED_CONTENT = {
       "caption": "Discovery illustration · not a photograph of the find",
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/12/09/thracian-kings-macedonia-rome/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-35d2870bddd75cea",
+      "mode": "news",
+      "title": "Elaborate Greek Tomb Investigated in Romania",
+      "published": "2026-12-09",
+      "publishedLabel": "9 December 2026",
+      "body": "BUCHAREST, ROMANIA—ZME Science reports that researchers including Maria-Magdalena Ştefan of the National Museum of Romanian […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/",
       "feedExtract": true
     },
     {
@@ -862,51 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/11/27/ancient-athens-tackle-counterfeit-money/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-67208bbe21583d16",
-      "mode": "news",
-      "title": "Why Ancient Ionian Greeks Were Slow to Embrace Athenian Pottery",
-      "published": "2026-11-27",
-      "publishedLabel": "27 November 2026",
-      "body": "Ancient Ionian Greeks were slow to embrace Athenian pottery, likely because of their thriving…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/11/27/ancient-ionian-greeks-slow-embrace-athenian-pottery/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-513b8bdc25b3ce16",
-      "mode": "news",
-      "title": "2,900-Year-Old Sanctuary Discovered on Greek Mountaintop",
-      "published": "2026-11-26",
-      "publishedLabel": "26 November 2026",
-      "body": "Archaeologists have discovered a 2,900-year-old sanctuary on a Greek mountaintop on the island of Euboea (Evia), revealing new…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/11/27/sanctuary-greek-mountaintop/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-1dd3b9af2e8ede48",
-      "mode": "news",
-      "title": "What Did Children in a Greek Colony Eat 2,500 Years Ago?",
-      "published": "2026-11-24",
-      "publishedLabel": "24 November 2026",
-      "body": "ATHENS, GEORGIA—Analysis of 2,500-year-old remains unearthed in the Greek colony of Himera on…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/11/24/what-did-children-in-a-greek-colony-eat-2500-years-ago/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,14 +937,14 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-09T18:56:00Z",
+    "lastSuccess": "2026-12-10T20:51:06Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-12-09"
+    "latestPublication": "2026-12-10"
   },
   "events": [
     {
