@@ -668,6 +668,21 @@
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-e7bfec0c228f4d36",
+      "mode": "news",
+      "title": "Researchers Map Roman Settlement in Southern Italy",
+      "published": "2026-12-14",
+      "publishedLabel": "14 December 2026",
+      "body": "LECCE, ITALY—Traces of a possible Roman amphitheater have been discovered at the site of Fioccaglia […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/14/researchers-map-roman-settlement-in-southern-italy/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-d36f5346135792bc",
       "mode": "news",
       "title": "Radar Scans Help Rescue a Sinking Roman Mosaic in Sicily",
@@ -891,21 +906,6 @@
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/11/29/one-race-two-winners-story-ancient-greek-athletics/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-a6821ba0704040e4",
-      "mode": "news",
-      "title": "How Ancient Athens Tackled Counterfeit Money 2,400 Years Ago",
-      "published": "2026-11-27",
-      "publishedLabel": "27 November 2026",
-      "body": "In ancient Athens, when a buyer offered a silver coin and a merchant had doubts…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/11/27/ancient-athens-tackle-counterfeit-money/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -936,14 +936,15 @@
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-10T20:51:06Z",
+    "lastSuccess": "2026-12-14T22:33:25Z",
     "sources": [
       "Archaeology magazine · AIA",
-      "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
-    "failedSources": [],
-    "latestPublication": "2026-12-10"
+    "failedSources": [
+      "TheCollector · News & Discoveries"
+    ],
+    "latestPublication": "2026-12-14"
   },
   "events": [
     {
