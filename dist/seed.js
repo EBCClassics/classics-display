@@ -669,6 +669,21 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-df4fb7b7f7f8b4fb",
+      "mode": "news",
+      "title": "Etruscan Sanctuary Re-Examined in Central Italy",
+      "published": "2026-12-15",
+      "publishedLabel": "15 December 2026",
+      "body": "LAZIO, ITALY—Excavations at the Etruscan site of Pozzarello, which is situated on a terrace overlooking […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/15/etruscan-sanctuary-re-examined-in-central-italy/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-e7bfec0c228f4d36",
       "mode": "news",
       "title": "Researchers Map Roman Settlement in Southern Italy",
@@ -892,21 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Archaeology magazine · AIA",
       "sourceUrl": "https://archaeology.org/news/2026/12/01/well-preserved-roman-chain-found-in-switzerland/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-8442c3da5bf1cc51",
-      "mode": "news",
-      "title": "One Race, Two Winners: A Rare Story From Ancient Greek Athletics",
-      "published": "2026-11-28",
-      "publishedLabel": "28 November 2026",
-      "body": "An ancient Greek epigram records a rare outcome in a Carian race in…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/11/29/one-race-two-winners-story-ancient-greek-athletics/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,7 +937,7 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-14T22:33:25Z",
+    "lastSuccess": "2026-12-16T01:08:07Z",
     "sources": [
       "Archaeology magazine · AIA",
       "Greek Reporter · archaeology"
@@ -945,7 +945,7 @@ window.SEEDED_CONTENT = {
     "failedSources": [
       "TheCollector · News & Discoveries"
     ],
-    "latestPublication": "2026-12-14"
+    "latestPublication": "2026-12-15"
   },
   "events": [
     {
