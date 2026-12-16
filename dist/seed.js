@@ -669,6 +669,21 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-c0d842ee1cb7fc22",
+      "mode": "news",
+      "title": "The Stunning Ancient Fresco Portraying a Greek Myth in Pompeii",
+      "published": "2026-12-16",
+      "publishedLabel": "16 December 2026",
+      "body": "An ancient fresco portraying a Greek myth discovered in Pompeii in 2018 is one…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/16/ancient-fresco-portraying-greek-myth-unveiled-in-pompeii-italy/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-df4fb7b7f7f8b4fb",
       "mode": "news",
       "title": "Etruscan Sanctuary Re-Examined in Central Italy",
@@ -892,21 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Archaeology magazine · AIA",
       "sourceUrl": "https://archaeology.org/news/2026/12/01/possible-roman-funerary-monument-unearthed-in-italy/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-9ac587c4dd22d652",
-      "mode": "news",
-      "title": "Well-Preserved Roman Chain Found in Switzerland",
-      "published": "2026-12-01",
-      "publishedLabel": "1 December 2026",
-      "body": "ESCHENZ, SWITZERLAND—La Brújula Verde reports that an iron chain estimated to be 2,000 years old […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/12/01/well-preserved-roman-chain-found-in-switzerland/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,7 +937,7 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-16T01:08:07Z",
+    "lastSuccess": "2026-12-16T15:57:22Z",
     "sources": [
       "Archaeology magazine · AIA",
       "Greek Reporter · archaeology"
@@ -945,7 +945,7 @@ window.SEEDED_CONTENT = {
     "failedSources": [
       "TheCollector · News & Discoveries"
     ],
-    "latestPublication": "2026-12-15"
+    "latestPublication": "2026-12-16"
   },
   "events": [
     {
