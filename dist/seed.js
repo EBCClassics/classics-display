@@ -669,6 +669,36 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-e65cf129f369a312",
+      "mode": "news",
+      "title": "Residential Cesspit Excavated in Pompeii",
+      "published": "2026-12-18",
+      "publishedLabel": "18 December 2026",
+      "body": "BOLOGNA, ITALY—EuroNews reports that a latrine and two cesspits have been identified at the Casa […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/18/residential-cesspit-excavated-in-pompeii/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-8618361a4aa1c169",
+      "mode": "news",
+      "title": "Roman Statue Reunited With Missing Head After More Than 130 Years",
+      "published": "2026-12-18",
+      "publishedLabel": "18 December 2026",
+      "body": "Archaeologists in central Italy have recovered the missing head and other fragments of…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/19/roman-statue-reunited-missing-head/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-c0d842ee1cb7fc22",
       "mode": "news",
       "title": "The Stunning Ancient Fresco Portraying a Greek Myth in Pompeii",
@@ -877,36 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/12/02/ancient-greek-starting-gate-nemea-hysplex/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-5601d9f0e86c911c",
-      "mode": "news",
-      "title": "Roman-Era Statue Unearthed in Southwestern Turkey",
-      "published": "2026-12-02",
-      "publishedLabel": "2 December 2026",
-      "body": "ANTALYA, TURKEY—Yeni Şafak reports that an 1,800-year-old marble statue has been unearthed in southwestern Turkey […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-d02cd155b2509bf9",
-      "mode": "news",
-      "title": "Possible Roman Funerary Monument Unearthed in Italy",
-      "published": "2026-12-01",
-      "publishedLabel": "1 December 2026",
-      "body": "ATRIPALDA, ITALY—The rectangular foundation of a Roman monument from the imperial period has been uncovered […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/12/01/possible-roman-funerary-monument-unearthed-in-italy/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,7 +937,7 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-16T15:57:22Z",
+    "lastSuccess": "2026-12-19T10:45:01Z",
     "sources": [
       "Archaeology magazine · AIA",
       "Greek Reporter · archaeology"
@@ -945,7 +945,7 @@ window.SEEDED_CONTENT = {
     "failedSources": [
       "TheCollector · News & Discoveries"
     ],
-    "latestPublication": "2026-12-16"
+    "latestPublication": "2026-12-18"
   },
   "events": [
     {
