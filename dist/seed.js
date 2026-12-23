@@ -669,6 +669,21 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-5bb0dfd5b7dab86d",
+      "mode": "news",
+      "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
+      "published": "2026-12-22",
+      "publishedLabel": "22 December 2026",
+      "body": "MACEDONIA, GREECE—Ekathimerini reports that a mosaic made of pebbles has been discovered in the banquet […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-e65cf129f369a312",
       "mode": "news",
       "title": "Residential Cesspit Excavated in Pompeii",
@@ -892,21 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-b2ca0695f9aafff8",
-      "mode": "news",
-      "title": "How Ancient Greek Runners Were Kept From Jumping the Gun",
-      "published": "2026-12-02",
-      "publishedLabel": "2 December 2026",
-      "body": "Stone sockets in the stadium at Nemea and an unexpected clue from ancient catapults…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/12/02/ancient-greek-starting-gate-nemea-hysplex/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,7 +937,7 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-19T10:45:01Z",
+    "lastSuccess": "2026-12-23T12:16:58Z",
     "sources": [
       "Archaeology magazine · AIA",
       "Greek Reporter · archaeology"
@@ -945,7 +945,7 @@ window.SEEDED_CONTENT = {
     "failedSources": [
       "TheCollector · News & Discoveries"
     ],
-    "latestPublication": "2026-12-18"
+    "latestPublication": "2026-12-22"
   },
   "events": [
     {
