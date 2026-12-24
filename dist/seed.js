@@ -669,6 +669,36 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-ba01724fed8356fa",
+      "mode": "news",
+      "title": "Why Ancient Greeks Saved Knucklebones From Sacrificed Animals",
+      "published": "2026-12-24",
+      "publishedLabel": "24 December 2026",
+      "body": "Ancient Greeks did not always leave knucklebones from sacrificed animals with the rest of the remains…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/24/ancient-greeks-saved-knucklebones-sacrificed-animals/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-fb520eeab3fc60c2",
+      "mode": "news",
+      "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
+      "published": "2026-12-23",
+      "publishedLabel": "23 December 2026",
+      "body": "ADIYAMAN PROVINCE, TURKEY—According to Greek Reporter, a Roman-era sculpture has been unearthed at the site […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/23/portrait-sculpture-uncovered-in-ancient-city-of-perre/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-5bb0dfd5b7dab86d",
       "mode": "news",
       "title": "Pebble Mosaic Floor Unearthed in Northern Greece",
@@ -877,36 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/12/04/samos-wealthiest-island-ancient-greece/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-f8a699245f42f51e",
-      "mode": "news",
-      "title": "How Ancient Greek Words Became ‘Heathen’ in Bible Translations",
-      "published": "2026-12-03",
-      "publishedLabel": "3 December 2026",
-      "body": "Ancient Greek words referring to nations and non-Jewish peoples became “heathen” in early translations of…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/12/03/ancient-greek-words-heathen-bible-translations/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-9063b110a25d4790",
-      "mode": "news",
-      "title": "Alexander the Great’s Tomb Found Says Greek Archaeologist",
-      "published": "2026-12-03",
-      "publishedLabel": "3 December 2026",
-      "body": "Greek archaeologist Calliope Limneos-Papakosta says a monumental structure uncovered beneath a public park in Alexandria is…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,7 +937,7 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-23T12:16:58Z",
+    "lastSuccess": "2026-12-24T12:25:15Z",
     "sources": [
       "Archaeology magazine · AIA",
       "Greek Reporter · archaeology"
@@ -945,7 +945,7 @@ window.SEEDED_CONTENT = {
     "failedSources": [
       "TheCollector · News & Discoveries"
     ],
-    "latestPublication": "2026-12-22"
+    "latestPublication": "2026-12-24"
   },
   "events": [
     {
