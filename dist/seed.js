@@ -669,6 +669,21 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-c8215cf533598da3",
+      "mode": "news",
+      "title": "Roman-Era Tombstones Reveal Greek Presence in Ancient Tunisia",
+      "published": "2026-12-25",
+      "publishedLabel": "25 December 2026",
+      "body": "Names carved on Roman tombstones in Tunisia are giving researchers clues to where people in the…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Greek Reporter · archaeology",
+      "sourceUrl": "https://greekreporter.com/2026/12/25/roman-tombstones-tunisia-greek-presence/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-ba01724fed8356fa",
       "mode": "news",
       "title": "Why Ancient Greeks Saved Knucklebones From Sacrificed Animals",
@@ -689,7 +704,7 @@ window.SEEDED_CONTENT = {
       "title": "Portrait Sculpture Uncovered in Ancient City of Perre",
       "published": "2026-12-23",
       "publishedLabel": "23 December 2026",
-      "body": "ADIYAMAN PROVINCE, TURKEY—According to Greek Reporter, a Roman-era sculpture has been unearthed at the site […]…",
+      "body": "ADIYAMAN PROVINCE, TURKEY—According to the Greek Reporter, a Roman-era sculpture has been unearthed at the […]…",
       "why": "What evidence supports the discovery, and what remains uncertain?",
       "image": "assets/discoveries.svg",
       "imageAlt": "Illustration of an ancient pot and magnifying glass",
@@ -892,21 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/12/08/human-skulls-roman-amphitheater-spain/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-2e7531d35c5bbea7",
-      "mode": "news",
-      "title": "How Samos Became One of the Wealthiest Islands of Ancient Greece",
-      "published": "2026-12-04",
-      "publishedLabel": "4 December 2026",
-      "body": "The ancient Greek island of Samos (Greek: Σάμος) became one of the wealthiest…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Greek Reporter · archaeology",
-      "sourceUrl": "https://greekreporter.com/2026/12/04/samos-wealthiest-island-ancient-greece/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,7 +937,7 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-24T12:25:15Z",
+    "lastSuccess": "2026-12-25T12:10:47Z",
     "sources": [
       "Archaeology magazine · AIA",
       "Greek Reporter · archaeology"
@@ -945,7 +945,7 @@ window.SEEDED_CONTENT = {
     "failedSources": [
       "TheCollector · News & Discoveries"
     ],
-    "latestPublication": "2026-12-24"
+    "latestPublication": "2026-12-25"
   },
   "events": [
     {
