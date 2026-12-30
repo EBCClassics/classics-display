@@ -4,6 +4,8 @@ A self-contained, silent display for a 16:9 television. The design uses Philip's
 
 ## Current live setup
 
+- Publishing waits for GitHub to list the exact upload before deploying. See [Publishing](PUBLISHING.md) for retry limits.
+
 - **Live display:** https://ebcclassics.github.io/classics-display/
 - **Master repository:** https://github.com/EBCClassics/classics-display
 - **Permanent local checkout:** `/Users/philipcanning/Documents/Codex/Projects/ClassicsDisplay`

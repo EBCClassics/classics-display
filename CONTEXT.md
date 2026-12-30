@@ -1,8 +1,10 @@
 # Classics Display: current context
 
-Updated: 7 November 2026.
+Updated: 30 December 2026.
 
 ## Purpose and working arrangement
+
+Before publishing, the workflow checks that GitHub lists the exact Pages upload for this run. It stops if the upload cannot be confirmed within one minute.
 
 A silent, TV-readable Classics Department display for Eastbourne College, embedded as a website panel in Planet eStream. Philip asks Codex for changes; Codex updates the project files and records, and a save to GitHub's `main` branch automatically runs checks and publishes the site at the same address. Philip should not need to edit JSON, re-upload a website or change the eStream URL for each content update.
 

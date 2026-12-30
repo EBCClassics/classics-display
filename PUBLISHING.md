@@ -40,6 +40,8 @@ The connected GitHub account could read the repository but its write requests re
 
 ## Daily discovery publication
 
+All runs check the current run’s artifact list before deployment. The workflow uses `actions: read` to check for a single unexpired `github-pages` upload matching the ID returned by the upload step. It waits three seconds before each of up to ten checks, with a one-minute limit on the step. If the check fails, inspect the upload ID and API errors in Actions. A fresh manual run from `main` can publish the latest saved work. The workflow never retries a deployment that has already started.
+
 The same workflow runs at 05:17 UTC daily and can be run manually. It checks AIA, TheCollector’s News & Discoveries and Greek Reporter’s archaeology feed for recent Greek/Roman discoveries, retains dated source extracts for up to 30 days, rebuilds credits/fallbacks, and runs both test suites. If the discovery bank changed, it saves content and the corresponding changelog/handover record to `main`, then deploys in the same run. Its short-lived repository token has `contents: write` for that save; there are no stored personal tokens. Unchanged notices require no repository commit, but the deployed check date is refreshed.
 
 Source-fetch failure preserves the last valid content and raises a warning. A later build or deployment failure leaves the last successful public deployment in place. GitHub scheduling can run late; it is a daily check, not a promise of a new story every morning. The Mac and Codex need not be open. The player checks published content every 15 minutes when online. Application changes still need one panel reload.

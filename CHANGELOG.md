@@ -1,5 +1,10 @@
 # Changelog
 
+## 30 December 2026: Pages publishing reliability
+
+- Updated checkout, Node setup and the Pages actions. Added a bounded check for the uploaded artifact before deployment after intermittent lookup failures including run 66.
+- Parsed the workflow and tested the check with six simulated cases. [Run 67](https://github.com/EBCClassics/classics-display/actions/runs/52755951474) passed all 38 tests and deployed successfully.
+
 ## 30 December 2026: daily discovery source check
 
 - Refreshed the source-attributed discovery bank (16 retained feed notices; latest report 2026-12-29). No generated reporting or remote photographs.

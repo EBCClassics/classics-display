@@ -1,6 +1,10 @@
 # Display testing record
 
-Updated on 7 November 2026. This records development checks, successful publication and Philip's reported Planet eStream test separately.
+Updated on 30 December 2026. This records development checks, successful publication and Philip's reported Planet eStream test separately.
+
+## Pages publishing, 30 December 2026
+
+The YAML parsed locally. The Bash check passed six simulated cases. It accepted immediate and delayed matches, including recovery from an API error. It rejected an absent artifact, the wrong ID, duplicate IDs and a missing upload ID. These checks used a stubbed GitHub CLI. [Push run 67](https://github.com/EBCClassics/classics-display/actions/runs/52755951474) passed 31 Node and seven Python tests, confirmed upload 18242744131 and deployed successfully. Push runs skip the scheduled source check.
 
 ## Per-display artwork motion, 7 November 2026
 

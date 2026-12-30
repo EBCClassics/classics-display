@@ -1,6 +1,6 @@
 # Classics Display: Codex handover
 
-Last implementation review: 7 November 2026. The dated news status below is maintained by the daily workflow.
+Last implementation review: 30 December 2026. The dated news status below is maintained by the daily workflow.
 
 ## Read first
 
@@ -9,6 +9,8 @@ Read `AGENTS.md` and `CONTEXT.md`, then `README.md`, `PUBLISHING.md`, `TESTING.m
 The live display is https://ebcclassics.github.io/classics-display/. The user wants to request changes through Codex and have saved GitHub updates publish automatically. The initial publishing setup is complete; do not recreate the repository, add Netlify or switch back to the private preview.
 
 ## Current state and latest user request
+
+**30 December 2026 publishing update.** Scheduled run 66 saved the news but failed at deployment when GitHub returned zero artifacts immediately after upload. The workflow now checks the upload ID with bounded retries and uses updated actions. Six local simulations passed. [Run 67](https://github.com/EBCClassics/classics-display/actions/runs/52755951474) deployed successfully. The next scheduled run will exercise the daily source check. Schedule and site content are unchanged by this fix.
 
 **Current motion update:** Philip reports movement on his laptop but not the school desktop in Edge. The tested live browser did animate. The desktop’s cause is unconfirmed; reduced-motion preferences or a cached/static fallback are possible. Added a per-display Automatic/On/Off setting and explicit `?motion=on` link. The setting is saved locally; the URL parameter also works when browser storage is unavailable. Automatic remains the default. Hidden controls now report why artwork is stopped. Pause and background suspension apply even when On is selected. Current application/cache version is v4; versioned scripts/styles and reload requests during installation refresh cached assets. Local checks: 31 Node and seven Python tests pass, plus browser Off/On and persistence checks. Published successfully from `2695e8219b62ed4c2964a72102ba10d8559b827c` through [workflow 42375679647](https://github.com/EBCClassics/classics-display/actions/runs/42375679647). Live On reported Playing, loaded the v4 scripts and persisted when the base page was reopened. School Edge/eStream still needs Philip’s check.
 
