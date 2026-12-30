@@ -6,6 +6,7 @@ on:
   schedule:
     - cron: '17 5 * * *'
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -19,8 +20,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Check discovery sources
@@ -48,10 +49,30 @@ jobs:
       - name: Report source failure
         if: github.event_name != 'push' && steps.news.outcome == 'failure'
         run: echo '::warning::Discovery source check failed. Publishing the last validated stories; original report dates and archive labels remain visible.'
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        id: upload
         with:
           path: dist
+      - name: Wait for the uploaded Pages artifact
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UPLOAD_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          : "${UPLOAD_ID:?Missing Pages upload ID}"
+          # The upload can finish before the run lists its artifacts.
+          for attempt in {1..10}; do
+            sleep 3
+            if ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+              --jq '.artifacts[] | select(.expired == false) | .id') && [[ "$ids" == "$UPLOAD_ID" ]]; then
+              echo "Pages artifact $UPLOAD_ID is ready."
+              exit 0
+            fi
+            echo "Waiting for Pages artifact $UPLOAD_ID ($attempt/10)."
+          done
+          echo "::error::Could not confirm Pages artifact $UPLOAD_ID for run $GITHUB_RUN_ID."
+          exit 1
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
