@@ -683,6 +683,21 @@
       "feedExtract": true
     },
     {
+      "id": "feed-4d3428f3ce5481a6",
+      "mode": "news",
+      "title": "Unusual Double-Doored Temple Unearthed in Greece",
+      "published": "2026-12-29",
+      "publishedLabel": "29 December 2026",
+      "body": "CHILIOMODI, GREECE—The Greek Ministry of Culture and Sports announced several new discoveries at ancient Tenea, […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-c8215cf533598da3",
       "mode": "news",
       "title": "Roman-Era Tombstones Reveal Greek Presence in Ancient Tunisia",
@@ -891,21 +906,6 @@
       "sourceLabel": "Archaeology magazine · AIA",
       "sourceUrl": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-7ea69813c1b0e892",
-      "mode": "news",
-      "title": "Laser Scans Offer New Look at Roman Colosseum Inscription",
-      "published": "2026-12-08",
-      "publishedLabel": "8 December 2026",
-      "body": "COVENTRY, ENGLAND—According to a statement released by the University of Warwick, a new high-resolution laser…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/12/08/laser-scans-offer-new-look-at-roman-colosseum-inscription/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -936,7 +936,7 @@
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-29T13:29:32Z",
+    "lastSuccess": "2026-12-30T12:48:02Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
