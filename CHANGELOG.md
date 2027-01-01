@@ -1,5 +1,10 @@
 # Changelog
 
+## 1 January 2027: daily discovery source check
+
+- Refreshed the source-attributed discovery bank (16 retained feed notices; latest report 2026-12-31). No generated reporting or remote photographs.
+- Content/scheduling checks and feed-safety checks passed before this save. Deployment outcome: [publishing workflow](https://github.com/EBCClassics/classics-display/actions/runs/53146146154); a saved commit alone does not establish successful deployment.
+
 ## 30 December 2026: Pages publishing reliability
 
 - Updated checkout, Node setup and the Pages actions. Added a bounded check for the uploaded artifact before deployment after intermittent lookup failures including run 66.

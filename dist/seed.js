@@ -669,6 +669,36 @@ window.SEEDED_CONTENT = {
       "sourceUrl": "https://pompeiisites.org/e-journal-degli-scavi-di-pompei/preliminary-results-of-an-integrated-geophysical-survey-at-the-villa-of-cicero/"
     },
     {
+      "id": "feed-8ed79824865f990a",
+      "mode": "news",
+      "title": "Burial Complex Uncovered in Alexandria",
+      "published": "2026-12-31",
+      "publishedLabel": "31 December 2026",
+      "body": "ALEXANDRIA, EGYPT—Egyptian archaeologists unearthed a new burial complex dating to the Ptolemaic and Roman periods […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/",
+      "feedExtract": true
+    },
+    {
+      "id": "feed-6bba69bb00244b60",
+      "mode": "news",
+      "title": "Roman Camp and Celtic Settlement Found in Germany",
+      "published": "2026-12-31",
+      "publishedLabel": "31 December 2026",
+      "body": "ESSLINGEN AM NECKAR, GERMANY—La Brújula Verde reports that officials from the Baden-Württemberg Office for Cultural […]…",
+      "why": "What evidence supports the discovery, and what remains uncertain?",
+      "image": "assets/discoveries.svg",
+      "imageAlt": "Illustration of an ancient pot and magnifying glass",
+      "caption": "Discovery illustration · not a photograph of the find",
+      "sourceLabel": "Archaeology magazine · AIA",
+      "sourceUrl": "https://archaeology.org/news/2026/12/31/roman-camp-and-celtic-settlement-found-in-germany/",
+      "feedExtract": true
+    },
+    {
       "id": "feed-dbef6d85b612c884",
       "mode": "news",
       "title": "How Sparta’s Army Shaped the Balance of Power in Ancient Greece",
@@ -877,36 +907,6 @@ window.SEEDED_CONTENT = {
       "sourceLabel": "Greek Reporter · archaeology",
       "sourceUrl": "https://greekreporter.com/2026/12/09/thracian-kings-macedonia-rome/",
       "feedExtract": true
-    },
-    {
-      "id": "feed-35d2870bddd75cea",
-      "mode": "news",
-      "title": "Elaborate Greek Tomb Investigated in Romania",
-      "published": "2026-12-09",
-      "publishedLabel": "9 December 2026",
-      "body": "BUCHAREST, ROMANIA—ZME Science reports that researchers including Maria-Magdalena Ştefan of the National Museum of Romanian […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/",
-      "feedExtract": true
-    },
-    {
-      "id": "feed-8a6de15820776d81",
-      "mode": "news",
-      "title": "Germany Repatriates Paleolithic Artifacts to Greece",
-      "published": "2026-12-08",
-      "publishedLabel": "8 December 2026",
-      "body": "BERLIN, GERMANY—The Guardian reports that more than 8,000 artifacts excavated in Greece by a Nazi […]…",
-      "why": "What evidence supports the discovery, and what remains uncertain?",
-      "image": "assets/discoveries.svg",
-      "imageAlt": "Illustration of an ancient pot and magnifying glass",
-      "caption": "Discovery illustration · not a photograph of the find",
-      "sourceLabel": "Archaeology magazine · AIA",
-      "sourceUrl": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
-      "feedExtract": true
     }
   ],
   "schedule": [
@@ -937,14 +937,14 @@ window.SEEDED_CONTENT = {
     }
   ],
   "newsStatus": {
-    "lastSuccess": "2026-12-30T12:48:02Z",
+    "lastSuccess": "2027-01-01T13:37:59Z",
     "sources": [
       "Archaeology magazine · AIA",
       "TheCollector · News & Discoveries",
       "Greek Reporter · archaeology"
     ],
     "failedSources": [],
-    "latestPublication": "2026-12-29"
+    "latestPublication": "2026-12-31"
   },
   "events": [
     {
